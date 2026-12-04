@@ -875,3 +875,17 @@ body { margin: 0; padding: 0; background: #101318; color: #d8dce3; font-family: 
   #workskin .hazard-graffiti .graffiti-main { font-size: 2em; }
   #workskin .ward-account-balance { overflow-wrap: anywhere; }
 }
+#workskin .hazard-graffiti {
+  text-align: center;
+  padding: 0.5em;
+  margin: 0.5em auto;
+  transform: rotate(-6deg);
+}
+
+#workskin .graffiti-image {
+  display: block;
+  width: 95%;
+  max-width: 450px;
+  height: auto;
+  margin: 0 auto;
+}
