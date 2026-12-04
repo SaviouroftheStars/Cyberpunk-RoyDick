@@ -1,0 +1,905 @@
+/* Standalone website foundation */
+html { background: #101318; }
+body { margin: 0; padding: 0; background: #101318; color: #d8dce3; font-family: Arial, Helvetica, sans-serif; font-size: 16px; }
+#workskin { max-width: 1000px; margin: 0 auto; }
+#workskin, #workskin * { box-sizing: border-box; }
+
+#workskin .arr-heading {
+  color: #e4e7ed;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 2.2em;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  text-shadow: 0 0 8px #747e90;
+}
+
+#workskin {
+  background-color: #101318;
+  color: #d8dce3;
+  padding: 1.5em;
+  line-height: 1.7;
+}
+
+#workskin p {
+  margin: 1em 0;
+}
+
+#workskin hr {
+  border: 0;
+  border-top: 1px solid #384554;
+  width: 65%;
+  margin: 3em auto;
+}
+
+#workskin .timeline {
+  text-align: center;
+  font-family: monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  padding: 0.8em 0;
+  margin: 2em auto;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+}
+
+#workskin .timeline-now {
+  color: #79c9f5;
+}
+
+#workskin .timeline-then {
+  color: #c5a5f5;
+}
+
+#workskin .municipal-display {
+  background-color: #060809;
+  color: #ffcf65;
+  border: 3px solid #41464a;
+  border-radius: 4px;
+  padding: 1.2em;
+  margin: 2em auto;
+  max-width: 30em;
+  text-align: center;
+  font-family: monospace;
+  text-shadow: 0 0 5px #9b762f;
+}
+
+#workskin .municipal-display p {
+  margin: 0.6em 0;
+}
+
+#workskin .municipal-heading {
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+#workskin .municipal-lights {
+  color: #9b762f;
+  font-size: 0.8em;
+  letter-spacing: 0.2em;
+}
+
+#workskin .municipal-face {
+  color: #ffcf65;
+  font-family: monospace;
+  text-shadow: 0 0 4px #9b762f;
+}
+
+#workskin .credit-transfer {
+  text-align: center;
+  font-family: monospace;
+  margin: 1.8em auto;
+  padding: 0.5em;
+  max-width: 24em;
+}
+
+#workskin .credit-transfer p {
+  margin: 0.2em 0;
+}
+
+#workskin .credit-amount {
+  color: #9affbb;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 8px #39b96b;
+}
+
+#workskin .credit-status {
+  color: #83e5ad;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ferris-ad {
+  color: #ffb8df;
+  text-align: center;
+  font-family: sans-serif;
+  padding: 1.5em 0.5em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .ferris-ad p {
+  margin: 0.7em 0;
+}
+
+#workskin .ferris-stars {
+  color: #ff48ac;
+  font-size: 1.3em;
+  text-shadow: 0 0 6px #ff389b,
+               0 0 12px #ff389b;
+}
+
+#workskin .ferris-headline {
+  color: #ff389b;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #ff389b,
+               0 0 15px #b50065;
+}
+
+#workskin .ferris-product {
+  color: #ffb8df;
+  font-size: 1.1em;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 5px #a62b76;
+}
+
+#workskin .ferris-exclusive {
+  color: #d7a3c5;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
+#workskin .lex-companion {
+  color: #b9dfff;
+  text-align: center;
+  font-family: monospace;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .lex-companion p {
+  margin: 0.8em 0;
+}
+
+#workskin .lex-ornament {
+  color: #459aff;
+  font-size: 1em;
+  text-shadow: 0 0 8px #459aff;
+}
+
+#workskin .lex-headline {
+  color: #459aff;
+  font-size: 1.9em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #459aff,
+               0 0 15px #155cc4;
+}
+
+#workskin .lex-companion .lex-name {
+  color: #b9dfff;
+  font-size: 1.2em;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  margin-top: 1.5em;
+  text-shadow: 0 0 5px #3978bc;
+}
+
+#workskin .lex-mark {
+  font-size: 0.65em;
+  vertical-align: super;
+}
+
+#workskin .lex-product {
+  color: #82b7f5;
+  font-size: 1em;
+  letter-spacing: 0.05em;
+}
+
+#workskin .lex-exclusive {
+  color: #82b7f5;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
+#workskin .star-ad {
+  color: #ffdab5;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .star-ad p {
+  margin: 0.8em 0;
+}
+
+#workskin .star-dna {
+  color: #ff7629;
+  font-family: monospace;
+  font-size: 1.2em;
+  text-shadow: 0 0 6px #ff7629,
+               0 0 12px #bc4e13;
+}
+
+#workskin .star-brand {
+  color: #d4a06c;
+  font-family: monospace;
+  font-size: 0.9em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+#workskin .star-headline {
+  color: #ff9e42;
+  font-size: 1.7em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #ff7629,
+               0 0 12px #bc4e13;
+}
+
+#workskin .star-product {
+  color: #ffdab5;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+#workskin .star-slogan {
+  color: #ff9e42;
+  font-size: 1em;
+  font-style: italic;
+}
+
+#workskin .star-compatibility {
+  color: #d4a06c;
+  font-family: monospace;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+#workskin .wayne-ad {
+  color: #d1d4d8;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .wayne-ad p {
+  margin: 0.8em 0;
+}
+
+#workskin .wayne-spine {
+  color: #c8cbd0;
+  font-family: monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-shadow: 0 1px 1px #080a0d,
+               0 0 5px #8c9299;
+}
+
+#workskin .wayne-headline {
+  color: #f0f1f2;
+  font-size: 1.9em;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  text-shadow: 0 2px 1px #080a0d,
+               0 0 6px #8c9299;
+}
+
+#workskin .wayne-product {
+  color: #d1d4d8;
+  font-size: 1.1em;
+  letter-spacing: 0.05em;
+}
+
+#workskin .wayne-brand {
+  color: #f0f1f2;
+  font-weight: bold;
+}
+
+#workskin .intercepted {
+  color: #ffb86b;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+  line-height: 1.6;
+  text-align: left;
+  border-left: 3px solid #a66b32;
+  padding: 0.5em 1em;
+  margin: 1.5em 0;
+}
+
+#workskin .intercepted p {
+  margin: 0.4em 0;
+}
+
+#workskin .intercepted-inline {
+  color: #ffb86b;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+}
+
+#workskin .wayne-insurance {
+  background-color: #222b32;
+  color: #9eafb9;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 1.5em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .wayne-insurance p {
+  margin: 0.7em 0;
+}
+
+#workskin .insurance-pattern {
+  color: #627987;
+  font-family: monospace;
+  font-size: 1em;
+}
+
+#workskin .insurance-headline {
+  color: #b5c7d2;
+  font-size: 1.4em;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+#workskin .insurance-description {
+  color: #9eafb9;
+  font-size: 1em;
+}
+
+#workskin .insurance-brand {
+  color: #b5c7d2;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+#workskin .narrows-ad {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 1.2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .narrows-ad p {
+  margin: 0.6em 0;
+}
+
+#workskin .narrows-pattern {
+  font-family: monospace;
+  font-size: 1.1em;
+}
+
+#workskin .narrows-headline {
+  font-size: 1.5em;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+#workskin .narrows-description {
+  font-size: 1em;
+}
+
+#workskin .narrows-promotion {
+  font-size: 0.9em;
+}
+
+#workskin .dream-ad {
+  background-color: #39345c;
+  color: #eee5f7;
+}
+
+#workskin .dream-ad .narrows-pattern {
+  color: #e5cc87;
+}
+
+#workskin .dream-ad .narrows-headline {
+  color: #d8c5f0;
+  font-style: italic;
+  font-weight: normal;
+}
+
+#workskin .dream-ad .narrows-description {
+  font-weight: bold;
+}
+
+#workskin .dream-ad .narrows-promotion {
+  color: #e5cc87;
+}
+
+#workskin .sleep-ad {
+  background-color: #36523b;
+  color: #d4e5c9;
+}
+
+#workskin .sleep-ad .narrows-pattern {
+  color: #93bc82;
+}
+
+#workskin .sleep-ad .narrows-headline {
+  color: #e4d879;
+}
+
+#workskin .liquidation-ad {
+  background-color: #922f32;
+  color: #f6dfcc;
+}
+
+#workskin .liquidation-ad .narrows-pattern {
+  color: #d89964;
+}
+
+#workskin .liquidation-ad .narrows-headline {
+  color: #ffe2b0;
+  font-weight: 900;
+}
+
+#workskin .liquidation-ad .narrows-description {
+  font-weight: bold;
+}
+
+#workskin .liquidation-ad .liquidation-pitch {
+  color: #ffdb63;
+  font-size: 2.5em;
+  font-weight: 900;
+  line-height: 1.2;
+  margin: 0.2em 0;
+}
+
+#workskin .uninsured-zone {
+  background-color: #f5d000;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 0.6em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .uninsured-frame {
+  border: 3px solid #171717;
+  padding: 1em;
+}
+
+#workskin .uninsured-zone p {
+  margin: 0.7em 0;
+}
+
+#workskin .hazard-pattern {
+  color: #171717;
+  font-family: monospace;
+  font-size: 1.4em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .hazard-notice {
+  color: #171717;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+#workskin .hazard-headline {
+  color: #171717;
+  font-size: 1.8em;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+#workskin .hazard-description {
+  color: #171717;
+  font-size: 1em;
+  font-style: italic;
+}
+
+#workskin .hazard-graffiti {
+  color: #a52222;
+  font-family: "Chalkduster", "Marker Felt",
+               "Segoe Print", "Comic Sans MS",
+               cursive;
+  font-weight: normal;
+  font-style: normal;
+  text-align: center;
+  text-shadow: 0 0 1px #a52222;
+  padding: 1em 0.5em;
+  transform: rotate(-6deg);
+}
+
+#workskin .hazard-graffiti .graffiti-main {
+  font-size: 2.8em;
+  font-weight: normal;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  text-align: center;
+  margin: 0.2em 0;
+}
+
+#workskin .hazard-graffiti .graffiti-secondary {
+  font-size: 1.5em;
+  font-weight: normal;
+  text-align: center;
+  margin: 0.3em 0;
+}
+
+#workskin .ward-panel {
+  background-color: #151f2a;
+  color: #d8eaff;
+  border: 1px solid #42617b;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 2em auto;
+  max-width: 40em;
+  line-height: 1.5;
+}
+
+#workskin .ward-panel p {
+  margin: 0.3em 0;
+}
+
+#workskin .ward-header {
+  background-color: #22394d;
+  padding: 1.2em;
+}
+
+#workskin .ward-logo {
+  color: #b0dbff;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+#workskin .ward-fullname {
+  color: #9bb8d0;
+  font-size: 0.7em;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-label {
+  color: #9bb8d0;
+}
+
+#workskin .ward-gold {
+  color: #f5df75;
+  font-weight: bold;
+}
+
+#workskin .ward-blue {
+  color: #80c7ff;
+  font-weight: bold;
+}
+
+#workskin .ward-muted {
+  color: #788795;
+}
+
+#workskin .ward-critical {
+  color: #ff526d;
+}
+
+#workskin .ward-hud {
+  background-color: #192734;
+  border-bottom: 1px solid #42617b;
+  padding: 0.8em;
+}
+
+#workskin .ward-hud-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  margin: 0;
+}
+
+#workskin .ward-hud-table td {
+  border: 0;
+  vertical-align: top;
+  padding: 0.3em;
+}
+
+#workskin .ward-identity {
+  font-size: 0.8em;
+  text-align: left;
+  line-height: 1.8;
+}
+
+#workskin .ward-rank {
+  color: #f5df75;
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-vitals {
+  font-size: 0.7em;
+  text-align: right;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-vitals p {
+  margin: 0.4em 0;
+}
+
+#workskin .ward-bar {
+  font-family: monospace;
+  font-size: 1.2em;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+#workskin .ward-health {
+  color: #83e5ad;
+}
+
+#workskin .ward-rest {
+  color: #f5df75;
+}
+
+#workskin .ward-nutrition {
+  color: #ff927e;
+}
+
+#workskin .ward-bar-empty {
+  color: #43525f;
+}
+
+#workskin .ward-assessment {
+  text-align: center;
+  padding: 1.2em 1em;
+}
+
+#workskin .ward-quest-icon {
+  color: #f5df75;
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-assessment .ward-notification {
+  color: #d8eaff;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  margin: 0.5em 0 0.8em;
+}
+
+#workskin .ward-assessment-details {
+  border-top: 1px solid #36546c;
+  padding-top: 0.6em;
+  font-size: 0.9em;
+  line-height: 1.8;
+}
+
+#workskin .ward-assessment-details p {
+  margin: 0.3em 0;
+}
+
+#workskin .ward-assessment .ward-timer-bar {
+  color: #4c91c5;
+  font-family: monospace;
+  font-size: 1em;
+  letter-spacing: 0.1em;
+  margin-top: 0.8em;
+}
+
+#workskin .ward-profile {
+  max-width: 30em;
+}
+
+#workskin .ward-profile .ward-header {
+  padding: 0.5em 0.8em;
+}
+
+#workskin .ward-profile .ward-logo {
+  font-size: 1.2em;
+}
+
+#workskin .ward-profile .ward-hud {
+  border-bottom: 0;
+}
+
+#workskin .ward-critical {
+  color: #ff526d;
+}
+
+#workskin .ward-rank-low {
+  color: #ff526d;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+#workskin .ward-receipt {
+  max-width: 32em;
+}
+
+#workskin .ward-receipt .ward-header {
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-receipt .ward-logo {
+  font-size: 1.5em;
+}
+
+#workskin .ward-receipt-identity {
+  background-color: #192734;
+  padding: 0.8em 1em;
+  font-size: 0.8em;
+}
+
+#workskin .ward-receipt-body {
+  padding: 1em;
+}
+
+#workskin .ward-purchases {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  font-size: 0.8em;
+  margin: 0;
+}
+
+#workskin .ward-purchases td {
+  border: 0;
+  border-bottom: 1px solid #36546c;
+  padding: 0.7em 0.3em;
+}
+
+#workskin .ward-item {
+  text-align: left;
+}
+
+#workskin .ward-cost {
+  text-align: right;
+  white-space: nowrap;
+}
+
+#workskin .ward-purchases .ward-total td {
+  font-weight: bold;
+  border-bottom: 0;
+  padding-top: 1em;
+}
+
+#workskin .ward-account {
+  background-color: #101820;
+  text-align: center;
+  padding: 0.8em;
+  margin: 0.8em 0;
+}
+
+#workskin .ward-account-label {
+  color: #9bb8d0;
+  font-size: 0.75em;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-account-balance {
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-debt-high {
+  color: #ff526d;
+}
+
+#workskin .ward-debt-moderate {
+  color: #f5df75;
+}
+
+#workskin .ward-approved {
+  color: #83e5ad;
+  text-align: center;
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-infraction {
+  max-width: 32em;
+}
+
+#workskin .ward-infraction .ward-header {
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-infraction .ward-logo {
+  font-size: 1.5em;
+}
+
+#workskin .ward-infraction-warning {
+  background-color: #39232c;
+  border-top: 1px solid #913746;
+  border-bottom: 1px solid #913746;
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-infraction-title {
+  color: #ff526d;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-infraction-type {
+  color: #ff899b;
+  font-size: 0.9em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-penalty-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  margin: 0;
+}
+
+#workskin .ward-penalty-table td {
+  border: 0;
+  border-bottom: 1px solid #36546c;
+  padding: 0.6em 0.3em;
+}
+
+#workskin .ward-penalty-label {
+  color: #ff899b;
+  font-size: 0.9em;
+  font-weight: bold;
+  text-align: left;
+}
+
+#workskin .ward-penalty-amount {
+  color: #ff526d;
+  font-weight: bold;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#workskin .ward-notification-group {
+  text-align: center;
+  margin: 2em auto;
+}
+
+#workskin .ward-notification-group .ward-infraction {
+  display: inline-block;
+  vertical-align: top;
+  width: 19em;
+  max-width: 95%;
+  margin: 0.4em 2em;
+}
+
+/* Standalone adjustments */
+#workskin .ward-acquisition { color: #ff9e42; font-weight: bold; }
+#workskin .arr-title { text-align: center; margin: 2em auto; }
+#workskin .ward-notification-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1em 4em; }
+#workskin .ward-notification-group .ward-infraction { margin: 0; max-width: 100%; }
+@media (max-width: 600px) {
+  #workskin { padding: 1em; }
+  #workskin .arr-heading { font-size: 1.6em; }
+  #workskin .ward-notification-group { gap: 1em; }
+  #workskin .ward-hud { padding: .5em; }
+  #workskin .ward-hud-table td { padding: .2em; }
+  #workskin .ward-identity { overflow-wrap: anywhere; }
+  #workskin .ward-bar { font-size: 1em; }
+  #workskin .hazard-graffiti .graffiti-main { font-size: 2em; }
+  #workskin .ward-account-balance { overflow-wrap: anywhere; }
+}
