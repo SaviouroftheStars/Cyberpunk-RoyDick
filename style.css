@@ -889,3 +889,18 @@ body { margin: 0; padding: 0; background: #101318; color: #d8dce3; font-family: 
   height: auto;
   margin: 0 auto;
 }
+#workskin .hazard-graffiti {
+  width: 100%;
+  padding: 0;
+  margin: 1em auto;
+  text-align: center;
+  transform: rotate(-6deg);
+}
+
+#workskin .hazard-graffiti img {
+  display: block;
+  width: 85%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
