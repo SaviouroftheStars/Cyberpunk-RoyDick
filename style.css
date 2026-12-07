@@ -904,3 +904,75 @@ body { margin: 0; padding: 0; background: #101318; color: #d8dce3; font-family: 
   height: auto;
   margin: 0 auto;
 }
+
+.lex-subscriptions {
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto 0;
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+.lex-tier {
+  box-sizing: border-box;
+  margin: 12px 0;
+  padding: 16px 12px;
+  border: 1px solid #304e7c;
+  background-color: rgba(35, 85, 160, 0.05);
+}
+
+.lex-tier-name {
+  color: #80b1ff;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.25em;
+  margin-bottom: 8px;
+}
+
+.lex-tier-price {
+  color: #8bb6ff;
+  font-size: 1.65em;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.lex-tier-period {
+  font-size: 0.45em;
+  font-weight: normal;
+  letter-spacing: 0.03em;
+}
+
+.lex-tier-features {
+  color: #a1b6d5;
+  font-size: 0.78em;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+/* PREMIUM TIER */
+
+.lex-tier-premium {
+  border-color: #487fc9;
+  background-color: rgba(35, 85, 160, 0.09);
+}
+
+/* EXCLUSIVE TIER */
+
+.lex-tier-exclusive {
+  border-color: #599aff;
+  background-color: rgba(35, 85, 160, 0.16);
+  box-shadow: 0 0 12px rgba(65, 130, 255, 0.15);
+}
+
+.lex-tier-exclusive .lex-tier-name {
+  color: #9cc6ff;
+}
+
+.lex-tier-exclusive .lex-tier-price {
+  color: #b4d3ff;
+  text-shadow: 0 0 8px rgba(80, 145, 255, 0.4);
+}
+
+.lex-tier-exclusive .lex-tier-features {
+  color: #b1c8e9;
+}
