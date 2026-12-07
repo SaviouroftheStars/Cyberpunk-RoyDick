@@ -976,3 +976,10 @@ body { margin: 0; padding: 0; background: #101318; color: #d8dce3; font-family: 
 .lex-tier-exclusive .lex-tier-features {
   color: #b1c8e9;
 }
+.grayson-hologram {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  margin: 20px auto;
+}
