@@ -1,1 +1,61 @@
+/* ========================================
+   STANDALONE WEBSITE FOUNDATION
+   GitHub Pages only — not for AO3
+   ======================================== */
 
+html {
+  background: #101318;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #101318;
+  color: #d8dce3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+#workskin {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#workskin,
+#workskin * {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   RESPONSIVE LAYOUT
+   ======================================== */
+
+@media (max-width: 600px) {
+  #workskin {
+    padding: 1em;
+  }
+
+  #workskin .arr-heading {
+    font-size: 1.6em;
+  }
+
+  #workskin .ward-hud {
+    padding: 0.5em;
+  }
+
+  #workskin .ward-hud-table td {
+    padding: 0.2em;
+  }
+
+  #workskin .ward-identity {
+    overflow-wrap: anywhere;
+  }
+
+  #workskin .ward-bar {
+    font-size: 1em;
+  }
+
+  #workskin .ward-account-balance {
+    overflow-wrap: anywhere;
+  }
+}
