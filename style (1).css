@@ -1,0 +1,2481 @@
+#workskin .arr-heading {
+  color: #e4e7ed;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 2.2em;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  text-shadow: 0 0 8px #747e90;
+}
+
+#workskin {
+  background-color: #101318;
+  color: #d8dce3;
+  padding: 1.5em;
+  line-height: 1.7;
+}
+
+#workskin p {
+  margin: 1em 0;
+}
+
+#workskin hr {
+  border: 0;
+  border-top: 1px solid #384554;
+  width: 65%;
+  margin: 3em auto;
+}
+
+#workskin .timeline {
+  text-align: center;
+  font-family: monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  padding: 0.8em 0;
+  margin: 2em auto;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+}
+
+#workskin .timeline-now {
+  color: #79c9f5;
+}
+
+#workskin .timeline-then {
+  color: #c5a5f5;
+}
+
+#workskin .municipal-display {
+  background-color: #060809;
+  color: #ffcf65;
+  border: 3px solid #41464a;
+  border-radius: 4px;
+  padding: 1.2em;
+  margin: 2em auto;
+  max-width: 30em;
+  text-align: center;
+  font-family: monospace;
+  text-shadow: 0 0 5px #9b762f;
+}
+
+#workskin .municipal-display p {
+  margin: 0.6em 0;
+}
+
+#workskin .municipal-heading {
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+#workskin .municipal-lights {
+  color: #9b762f;
+  font-size: 0.8em;
+  letter-spacing: 0.2em;
+}
+
+#workskin .municipal-face {
+  color: #ffcf65;
+  font-family: monospace;
+  text-shadow: 0 0 4px #9b762f;
+}
+
+#workskin .credit-transfer {
+  text-align: center;
+  font-family: monospace;
+  margin: 1.8em auto;
+  padding: 0.5em;
+  max-width: 24em;
+}
+
+#workskin .credit-transfer p {
+  margin: 0.2em 0;
+}
+
+#workskin .credit-amount {
+  color: #9affbb;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 8px #39b96b;
+}
+
+#workskin .credit-status {
+  color: #83e5ad;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ferris-ad {
+  color: #ffb8df;
+  text-align: center;
+  font-family: sans-serif;
+  padding: 1.5em 0.5em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .ferris-ad p {
+  margin: 0.7em 0;
+}
+
+#workskin .ferris-stars {
+  color: #ff48ac;
+  font-size: 1.3em;
+  text-shadow: 0 0 6px #ff389b,
+               0 0 12px #ff389b;
+}
+
+#workskin .ferris-headline {
+  color: #ff389b;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #ff389b,
+               0 0 15px #b50065;
+}
+
+#workskin .ferris-product {
+  color: #ffb8df;
+  font-size: 1.1em;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 5px #a62b76;
+}
+
+#workskin .ferris-exclusive {
+  color: #d7a3c5;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
+#workskin .lex-companion {
+  color: #b9dfff;
+  text-align: center;
+  font-family: monospace;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .lex-companion p {
+  margin: 0.8em 0;
+}
+
+#workskin .lex-ornament {
+  color: #459aff;
+  font-size: 1em;
+  text-shadow: 0 0 8px #459aff;
+}
+
+#workskin .lex-headline {
+  color: #459aff;
+  font-size: 1.9em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #459aff,
+               0 0 15px #155cc4;
+}
+
+#workskin .lex-companion .lex-name {
+  color: #b9dfff;
+  font-size: 1.2em;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  margin-top: 1.5em;
+  text-shadow: 0 0 5px #3978bc;
+}
+
+#workskin .lex-mark {
+  font-size: 0.65em;
+  vertical-align: super;
+}
+
+#workskin .lex-product {
+  color: #82b7f5;
+  font-size: 1em;
+  letter-spacing: 0.05em;
+}
+
+#workskin .lex-exclusive {
+  color: #82b7f5;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
+#workskin .star-ad {
+  color: #ffdab5;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .star-ad p {
+  margin: 0.8em 0;
+}
+
+#workskin .star-dna {
+  color: #ff7629;
+  font-family: monospace;
+  font-size: 1.2em;
+  text-shadow: 0 0 6px #ff7629,
+               0 0 12px #bc4e13;
+}
+
+#workskin .star-brand {
+  color: #d4a06c;
+  font-family: monospace;
+  font-size: 0.9em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+#workskin .star-headline {
+  color: #ff9e42;
+  font-size: 1.7em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-shadow: 0 0 5px #ff7629,
+               0 0 12px #bc4e13;
+}
+
+#workskin .star-product {
+  color: #ffdab5;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+#workskin .star-slogan {
+  color: #ff9e42;
+  font-size: 1em;
+  font-style: italic;
+}
+
+#workskin .star-compatibility {
+  color: #d4a06c;
+  font-family: monospace;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+#workskin .wayne-ad {
+  color: #d1d4d8;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .wayne-ad p {
+  margin: 0.8em 0;
+}
+
+#workskin .wayne-spine {
+  color: #c8cbd0;
+  font-family: monospace;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-shadow: 0 1px 1px #080a0d,
+               0 0 5px #8c9299;
+}
+
+#workskin .wayne-headline {
+  color: #f0f1f2;
+  font-size: 1.9em;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  text-shadow: 0 2px 1px #080a0d,
+               0 0 6px #8c9299;
+}
+
+#workskin .wayne-product {
+  color: #d1d4d8;
+  font-size: 1.1em;
+  letter-spacing: 0.05em;
+}
+
+#workskin .wayne-brand {
+  color: #f0f1f2;
+  font-weight: bold;
+}
+
+#workskin .intercepted {
+  color: #ffb86b;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+  line-height: 1.6;
+  text-align: left;
+  border-left: 3px solid #a66b32;
+  padding: 0.5em 1em;
+  margin: 1.5em 0;
+}
+
+#workskin .intercepted p {
+  margin: 0.4em 0;
+}
+
+#workskin .intercepted-inline {
+  color: #ffb86b;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95em;
+}
+
+#workskin .wayne-insurance {
+  background-color: #222b32;
+  color: #9eafb9;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 1.5em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .wayne-insurance p {
+  margin: 0.7em 0;
+}
+
+#workskin .insurance-pattern {
+  color: #627987;
+  font-family: monospace;
+  font-size: 1em;
+}
+
+#workskin .insurance-headline {
+  color: #b5c7d2;
+  font-size: 1.4em;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+#workskin .insurance-description {
+  color: #9eafb9;
+  font-size: 1em;
+}
+
+#workskin .insurance-brand {
+  color: #b5c7d2;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+#workskin .narrows-ad {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 1.2em 1em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .narrows-ad p {
+  margin: 0.6em 0;
+}
+
+#workskin .narrows-pattern {
+  font-family: monospace;
+  font-size: 1.1em;
+}
+
+#workskin .narrows-headline {
+  font-size: 1.5em;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+#workskin .narrows-description {
+  font-size: 1em;
+}
+
+#workskin .narrows-promotion {
+  font-size: 0.9em;
+}
+
+#workskin .dream-ad {
+  background-color: #39345c;
+  color: #eee5f7;
+}
+
+#workskin .dream-ad .narrows-pattern {
+  color: #e5cc87;
+}
+
+#workskin .dream-ad .narrows-headline {
+  color: #d8c5f0;
+  font-style: italic;
+  font-weight: normal;
+}
+
+#workskin .dream-ad .narrows-description {
+  font-weight: bold;
+}
+
+#workskin .dream-ad .narrows-promotion {
+  color: #e5cc87;
+}
+
+#workskin .sleep-ad {
+  background-color: #36523b;
+  color: #d4e5c9;
+}
+
+#workskin .sleep-ad .narrows-pattern {
+  color: #93bc82;
+}
+
+#workskin .sleep-ad .narrows-headline {
+  color: #e4d879;
+}
+
+#workskin .liquidation-ad {
+  background-color: #922f32;
+  color: #f6dfcc;
+}
+
+#workskin .liquidation-ad .narrows-pattern {
+  color: #d89964;
+}
+
+#workskin .liquidation-ad .narrows-headline {
+  color: #ffe2b0;
+  font-weight: 900;
+}
+
+#workskin .liquidation-ad .narrows-description {
+  font-weight: bold;
+}
+
+#workskin .liquidation-ad .liquidation-pitch {
+  color: #ffdb63;
+  font-size: 2.5em;
+  font-weight: 900;
+  line-height: 1.2;
+  margin: 0.2em 0;
+}
+
+#workskin .uninsured-zone {
+  background-color: #f5d000;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 0.6em;
+  margin: 2em auto;
+  max-width: 36em;
+}
+
+#workskin .uninsured-frame {
+  border: 3px solid #171717;
+  padding: 1em;
+}
+
+#workskin .uninsured-zone p {
+  margin: 0.7em 0;
+}
+
+#workskin .hazard-pattern {
+  color: #171717;
+  font-family: monospace;
+  font-size: 1.4em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .hazard-notice {
+  color: #171717;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+#workskin .hazard-headline {
+  color: #171717;
+  font-size: 1.8em;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+#workskin .hazard-description {
+  color: #171717;
+  font-size: 1em;
+  font-style: italic;
+}
+
+#workskin .ward-panel {
+  background-color: #151f2a;
+  color: #d8eaff;
+  border: 1px solid #42617b;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 2em auto;
+  max-width: 40em;
+  line-height: 1.5;
+}
+
+#workskin .ward-panel p {
+  margin: 0.3em 0;
+}
+
+#workskin .ward-header {
+  background-color: #22394d;
+  padding: 1.2em;
+}
+
+#workskin .ward-logo {
+  color: #b0dbff;
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+}
+
+#workskin .ward-fullname {
+  color: #9bb8d0;
+  font-size: 0.7em;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-label {
+  color: #9bb8d0;
+}
+
+#workskin .ward-gold {
+  color: #f5df75;
+  font-weight: bold;
+}
+
+#workskin .ward-blue {
+  color: #80c7ff;
+  font-weight: bold;
+}
+
+#workskin .ward-muted {
+  color: #788795;
+}
+
+#workskin .ward-critical {
+  color: #ff526d;
+}
+
+#workskin .ward-hud {
+  background-color: #192734;
+  border-bottom: 1px solid #42617b;
+  padding: 0.8em;
+}
+
+#workskin .ward-hud-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  margin: 0;
+}
+
+#workskin .ward-hud-table td {
+  border: 0;
+  vertical-align: top;
+  padding: 0.3em;
+}
+
+#workskin .ward-identity {
+  font-size: 0.8em;
+  text-align: left;
+  line-height: 1.8;
+}
+
+#workskin .ward-rank {
+  color: #f5df75;
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-vitals {
+  font-size: 0.7em;
+  text-align: right;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-vitals p {
+  margin: 0.4em 0;
+}
+
+#workskin .ward-bar {
+  font-family: monospace;
+  font-size: 1.2em;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+#workskin .ward-health {
+  color: #83e5ad;
+}
+
+#workskin .ward-rest {
+  color: #f5df75;
+}
+
+#workskin .ward-nutrition {
+  color: #ff927e;
+}
+
+#workskin .ward-bar-empty {
+  color: #43525f;
+}
+
+#workskin .ward-assessment {
+  text-align: center;
+  padding: 1.2em 1em;
+}
+
+#workskin .ward-quest-icon {
+  color: #f5df75;
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-assessment .ward-notification {
+  color: #d8eaff;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  margin: 0.5em 0 0.8em;
+}
+
+#workskin .ward-assessment-details {
+  border-top: 1px solid #36546c;
+  padding-top: 0.6em;
+  font-size: 0.9em;
+  line-height: 1.8;
+}
+
+#workskin .ward-assessment-details p {
+  margin: 0.3em 0;
+}
+
+#workskin .ward-assessment .ward-timer-bar {
+  color: #4c91c5;
+  font-family: monospace;
+  font-size: 1em;
+  letter-spacing: 0.1em;
+  margin-top: 0.8em;
+}
+
+#workskin .ward-profile {
+  max-width: 30em;
+}
+
+#workskin .ward-profile .ward-header {
+  padding: 0.5em 0.8em;
+}
+
+#workskin .ward-profile .ward-logo {
+  font-size: 1.2em;
+}
+
+#workskin .ward-profile .ward-hud {
+  border-bottom: 0;
+}
+
+#workskin .ward-critical {
+  color: #ff526d;
+}
+
+#workskin .ward-rank-low {
+  color: #ff526d;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+#workskin .ward-receipt {
+  max-width: 32em;
+}
+
+#workskin .ward-receipt .ward-header {
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-receipt .ward-logo {
+  font-size: 1.5em;
+}
+
+#workskin .ward-receipt-identity {
+  background-color: #192734;
+  padding: 0.8em 1em;
+  font-size: 0.8em;
+}
+
+#workskin .ward-receipt-body {
+  padding: 1em;
+}
+
+#workskin .ward-purchases {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  font-size: 0.8em;
+  margin: 0;
+}
+
+#workskin .ward-purchases td {
+  border: 0;
+  border-bottom: 1px solid #36546c;
+  padding: 0.7em 0.3em;
+}
+
+#workskin .ward-item {
+  text-align: left;
+}
+
+#workskin .ward-cost {
+  text-align: right;
+  white-space: nowrap;
+}
+
+#workskin .ward-purchases .ward-total td {
+  font-weight: bold;
+  border-bottom: 0;
+  padding-top: 1em;
+}
+
+#workskin .ward-account {
+  background-color: #101820;
+  text-align: center;
+  padding: 0.8em;
+  margin: 0.8em 0;
+}
+
+#workskin .ward-account-label {
+  color: #9bb8d0;
+  font-size: 0.75em;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-account-balance {
+  font-size: 1.6em;
+  font-weight: bold;
+}
+
+#workskin .ward-debt-high {
+  color: #ff526d;
+}
+
+#workskin .ward-debt-moderate {
+  color: #f5df75;
+}
+
+#workskin .ward-approved {
+  color: #83e5ad;
+  text-align: center;
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-infraction {
+  max-width: 32em;
+}
+
+#workskin .ward-infraction .ward-header {
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-infraction .ward-logo {
+  font-size: 1.5em;
+}
+
+#workskin .ward-infraction-warning {
+  background-color: #39232c;
+  border-top: 1px solid #913746;
+  border-bottom: 1px solid #913746;
+  text-align: center;
+  padding: 0.8em;
+}
+
+#workskin .ward-infraction-title {
+  color: #ff526d;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-infraction-type {
+  color: #ff899b;
+  font-size: 0.9em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+#workskin .ward-penalty-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0;
+  margin: 0;
+}
+
+#workskin .ward-penalty-table td {
+  border: 0;
+  border-bottom: 1px solid #36546c;
+  padding: 0.6em 0.3em;
+}
+
+#workskin .ward-penalty-label {
+  color: #ff899b;
+  font-size: 0.9em;
+  font-weight: bold;
+  text-align: left;
+}
+
+#workskin .ward-penalty-amount {
+  color: #ff526d;
+  font-weight: bold;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#workskin .ward-notification-group {
+  text-align: center;
+  margin: 2em auto;
+}
+
+#workskin .ward-notification-group .ward-infraction {
+  display: inline-block;
+  vertical-align: top;
+  width: 19em;
+  max-width: 95%;
+  margin: 0.4em 2em;
+}
+
+#workskin .hazard-graffiti {
+  text-align: center;
+  padding: 0.5em;
+  margin: 0.5em auto;
+  transform: rotate(-6deg);
+}
+
+#workskin .graffiti-image {
+  display: block;
+  width: 95%;
+  max-width: 450px;
+  height: auto;
+  margin: 0 auto;
+}
+
+#workskin .lex-subscriptions {
+  width: 100%;
+  max-width: 420px;
+  margin: 20px auto 0;
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+#workskin .lex-tier {
+  box-sizing: border-box;
+  margin: 12px 0;
+  padding: 16px 12px;
+  border: 1px solid #304e7c;
+  background-color: rgba(35, 85, 160, 0.05);
+}
+
+#workskin .lex-tier-name {
+  color: #80b1ff;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.25em;
+  margin-bottom: 8px;
+}
+
+#workskin .lex-tier-price {
+  color: #8bb6ff;
+  font-size: 1.65em;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+#workskin .lex-tier-period {
+  font-size: 0.45em;
+  font-weight: normal;
+  letter-spacing: 0.03em;
+}
+
+#workskin .lex-tier-features {
+  color: #a1b6d5;
+  font-size: 0.78em;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+#workskin .lex-tier-premium {
+  border-color: #487fc9;
+  background-color: rgba(35, 85, 160, 0.09);
+}
+
+#workskin .lex-tier-exclusive {
+  border-color: #599aff;
+  background-color: rgba(35, 85, 160, 0.16);
+  box-shadow: 0 0 12px rgba(65, 130, 255, 0.15);
+}
+
+#workskin .lex-tier-exclusive .lex-tier-name {
+  color: #9cc6ff;
+}
+
+#workskin .lex-tier-exclusive .lex-tier-price {
+  color: #b4d3ff;
+  text-shadow: 0 0 8px rgba(80, 145, 255, 0.4);
+}
+
+#workskin .lex-tier-exclusive .lex-tier-features {
+  color: #b1c8e9;
+}
+
+#workskin .grayson-hologram {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  margin: 20px auto;
+}
+
+#workskin .ward-eye {
+  position: relative;
+  display: block;
+  width: 160px;
+  height: 160px;
+  margin: 8px auto;
+  font-size: 16px;
+  line-height: 0;
+}
+
+#workskin .ward-eye .we-bar {
+  position: absolute;
+  display: block;
+  width: 3px;
+  height: 11px;
+  top: 10px;
+  left: 78.5px;
+  background-color: #b0dbff;
+  transform-origin: 50% 70px;
+}
+
+#workskin .ward-eye .we-wide {
+  width: 6px;
+  left: 77px;
+}
+
+#workskin .ward-eye .we-long {
+  height: 19px;
+}
+
+#workskin .ward-eye .we-tooth {
+  position: absolute;
+  display: block;
+  width: 10px;
+  height: 9px;
+  top: 6px;
+  left: 75px;
+  background-color: #b0dbff;
+  transform-origin: 50% 74px;
+}
+
+#workskin .we-b0 {
+  transform: rotate(0deg);
+}
+
+#workskin .we-b1 {
+  transform: rotate(9.4737deg);
+}
+
+#workskin .we-b2 {
+  transform: rotate(18.9474deg);
+}
+
+#workskin .we-b3 {
+  transform: rotate(28.4211deg);
+}
+
+#workskin .we-b4 {
+  transform: rotate(37.8947deg);
+}
+
+#workskin .we-b5 {
+  transform: rotate(47.3684deg);
+}
+
+#workskin .we-b6 {
+  transform: rotate(56.8421deg);
+}
+
+#workskin .we-b7 {
+  transform: rotate(66.3158deg);
+}
+
+#workskin .we-b8 {
+  transform: rotate(75.7895deg);
+}
+
+#workskin .we-b9 {
+  transform: rotate(85.2632deg);
+}
+
+#workskin .we-b10 {
+  transform: rotate(94.7368deg);
+}
+
+#workskin .we-b11 {
+  transform: rotate(104.2105deg);
+}
+
+#workskin .we-b12 {
+  transform: rotate(113.6842deg);
+}
+
+#workskin .we-b13 {
+  transform: rotate(123.1579deg);
+}
+
+#workskin .we-b14 {
+  transform: rotate(132.6316deg);
+}
+
+#workskin .we-b15 {
+  transform: rotate(142.1053deg);
+}
+
+#workskin .we-b16 {
+  transform: rotate(151.5789deg);
+}
+
+#workskin .we-b17 {
+  transform: rotate(161.0526deg);
+}
+
+#workskin .we-b18 {
+  transform: rotate(170.5263deg);
+}
+
+#workskin .we-b19 {
+  transform: rotate(180deg);
+}
+
+#workskin .we-b20 {
+  transform: rotate(189.4737deg);
+}
+
+#workskin .we-b21 {
+  transform: rotate(198.9474deg);
+}
+
+#workskin .we-b22 {
+  transform: rotate(208.4211deg);
+}
+
+#workskin .we-b23 {
+  transform: rotate(217.8947deg);
+}
+
+#workskin .we-b24 {
+  transform: rotate(227.3684deg);
+}
+
+#workskin .we-b25 {
+  transform: rotate(236.8421deg);
+}
+
+#workskin .we-b26 {
+  transform: rotate(246.3158deg);
+}
+
+#workskin .we-b27 {
+  transform: rotate(255.7895deg);
+}
+
+#workskin .we-b28 {
+  transform: rotate(265.2632deg);
+}
+
+#workskin .we-b29 {
+  transform: rotate(274.7368deg);
+}
+
+#workskin .we-b30 {
+  transform: rotate(284.2105deg);
+}
+
+#workskin .we-b31 {
+  transform: rotate(293.6842deg);
+}
+
+#workskin .we-b32 {
+  transform: rotate(303.1579deg);
+}
+
+#workskin .we-b33 {
+  transform: rotate(312.6316deg);
+}
+
+#workskin .we-b34 {
+  transform: rotate(322.1053deg);
+}
+
+#workskin .we-b35 {
+  transform: rotate(331.5789deg);
+}
+
+#workskin .we-b36 {
+  transform: rotate(341.0526deg);
+}
+
+#workskin .we-b37 {
+  transform: rotate(350.5263deg);
+}
+
+#workskin .ward-eye .we-data-layer {
+  position: absolute;
+  display: block;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 160px;
+}
+
+#workskin .ward-eye .we-data-outer {
+  transform: rotate(90deg);
+}
+
+#workskin .ward-eye .we-data-inner {
+  transform: rotate(93deg);
+}
+
+#workskin .ward-eye .we-data {
+  position: absolute;
+  display: block;
+  width: 4.8px;
+  height: 8px;
+  top: 18px;
+  left: 80px;
+  background-color: #b0dbff;
+  transform-origin: 0 62px;
+}
+
+#workskin .ward-eye .we-data.we-thick {
+  width: 6.8px;
+}
+
+#workskin .ward-eye .we-data-inner .we-data {
+  top: 29px;
+  width: 3.89px;
+  transform-origin: 0 51px;
+}
+
+#workskin .ward-eye .we-data-inner .we-thick {
+  width: 5.51px;
+}
+
+#workskin .we-d0 {
+  transform: rotate(0deg);
+}
+
+#workskin .we-d1 {
+  transform: rotate(7.5deg);
+}
+
+#workskin .we-d2 {
+  transform: rotate(15deg);
+}
+
+#workskin .we-d3 {
+  transform: rotate(22.5deg);
+}
+
+#workskin .we-d4 {
+  transform: rotate(30deg);
+}
+
+#workskin .we-d5 {
+  transform: rotate(37.5deg);
+}
+
+#workskin .we-d6 {
+  transform: rotate(45deg);
+}
+
+#workskin .we-d7 {
+  transform: rotate(52.5deg);
+}
+
+#workskin .we-d8 {
+  transform: rotate(60deg);
+}
+
+#workskin .we-d9 {
+  transform: rotate(67.5deg);
+}
+
+#workskin .we-d10 {
+  transform: rotate(75deg);
+}
+
+#workskin .we-d11 {
+  transform: rotate(82.5deg);
+}
+
+#workskin .we-d12 {
+  transform: rotate(90deg);
+}
+
+#workskin .we-d13 {
+  transform: rotate(97.5deg);
+}
+
+#workskin .we-d14 {
+  transform: rotate(105deg);
+}
+
+#workskin .we-d15 {
+  transform: rotate(112.5deg);
+}
+
+#workskin .we-d16 {
+  transform: rotate(120deg);
+}
+
+#workskin .we-d17 {
+  transform: rotate(127.5deg);
+}
+
+#workskin .we-d18 {
+  transform: rotate(135deg);
+}
+
+#workskin .we-d19 {
+  transform: rotate(142.5deg);
+}
+
+#workskin .we-d20 {
+  transform: rotate(150deg);
+}
+
+#workskin .we-d21 {
+  transform: rotate(157.5deg);
+}
+
+#workskin .we-d22 {
+  transform: rotate(165deg);
+}
+
+#workskin .we-d23 {
+  transform: rotate(172.5deg);
+}
+
+#workskin .we-d24 {
+  transform: rotate(180deg);
+}
+
+#workskin .we-d25 {
+  transform: rotate(187.5deg);
+}
+
+#workskin .we-d26 {
+  transform: rotate(195deg);
+}
+
+#workskin .we-d27 {
+  transform: rotate(202.5deg);
+}
+
+#workskin .we-d28 {
+  transform: rotate(210deg);
+}
+
+#workskin .we-d29 {
+  transform: rotate(217.5deg);
+}
+
+#workskin .we-d30 {
+  transform: rotate(225deg);
+}
+
+#workskin .we-d31 {
+  transform: rotate(232.5deg);
+}
+
+#workskin .we-d32 {
+  transform: rotate(240deg);
+}
+
+#workskin .we-d33 {
+  transform: rotate(247.5deg);
+}
+
+#workskin .we-d34 {
+  transform: rotate(255deg);
+}
+
+#workskin .we-d35 {
+  transform: rotate(262.5deg);
+}
+
+#workskin .we-d36 {
+  transform: rotate(270deg);
+}
+
+#workskin .we-d37 {
+  transform: rotate(277.5deg);
+}
+
+#workskin .we-d38 {
+  transform: rotate(285deg);
+}
+
+#workskin .we-d39 {
+  transform: rotate(292.5deg);
+}
+
+#workskin .we-d40 {
+  transform: rotate(300deg);
+}
+
+#workskin .we-d41 {
+  transform: rotate(307.5deg);
+}
+
+#workskin .we-d42 {
+  transform: rotate(315deg);
+}
+
+#workskin .we-d43 {
+  transform: rotate(322.5deg);
+}
+
+#workskin .we-d44 {
+  transform: rotate(330deg);
+}
+
+#workskin .we-d45 {
+  transform: rotate(337.5deg);
+}
+
+#workskin .we-d46 {
+  transform: rotate(345deg);
+}
+
+#workskin .we-d47 {
+  transform: rotate(352.5deg);
+}
+
+#workskin .ward-eye .we-optical-outer {
+  position: absolute;
+  display: block;
+  top: 39.35px;
+  left: 39.35px;
+  width: 81.3px;
+  height: 81.3px;
+  box-sizing: border-box;
+  border: 1.3px solid #b0dbff;
+  border-radius: 50%;
+  background-color: #22394d;
+}
+
+#workskin .ward-eye .we-iris {
+  position: absolute;
+  display: block;
+  width: 1.5px;
+  height: 13px;
+  top: 43px;
+  left: 79.25px;
+  background-color: #b0dbff;
+  transform-origin: 50% 37px;
+}
+
+#workskin .ward-eye .we-iris-heavy {
+  width: 3px;
+  left: 78.5px;
+}
+
+#workskin .we-i0 {
+  transform: rotate(0deg);
+}
+
+#workskin .we-i1 {
+  transform: rotate(11.25deg);
+}
+
+#workskin .we-i2 {
+  transform: rotate(22.5deg);
+}
+
+#workskin .we-i3 {
+  transform: rotate(33.75deg);
+}
+
+#workskin .we-i4 {
+  transform: rotate(45deg);
+}
+
+#workskin .we-i5 {
+  transform: rotate(56.25deg);
+}
+
+#workskin .we-i6 {
+  transform: rotate(67.5deg);
+}
+
+#workskin .we-i7 {
+  transform: rotate(78.75deg);
+}
+
+#workskin .we-i8 {
+  transform: rotate(90deg);
+}
+
+#workskin .we-i9 {
+  transform: rotate(101.25deg);
+}
+
+#workskin .we-i10 {
+  transform: rotate(112.5deg);
+}
+
+#workskin .we-i11 {
+  transform: rotate(123.75deg);
+}
+
+#workskin .we-i12 {
+  transform: rotate(135deg);
+}
+
+#workskin .we-i13 {
+  transform: rotate(146.25deg);
+}
+
+#workskin .we-i14 {
+  transform: rotate(157.5deg);
+}
+
+#workskin .we-i15 {
+  transform: rotate(168.75deg);
+}
+
+#workskin .we-i16 {
+  transform: rotate(180deg);
+}
+
+#workskin .we-i17 {
+  transform: rotate(191.25deg);
+}
+
+#workskin .we-i18 {
+  transform: rotate(202.5deg);
+}
+
+#workskin .we-i19 {
+  transform: rotate(213.75deg);
+}
+
+#workskin .we-i20 {
+  transform: rotate(225deg);
+}
+
+#workskin .we-i21 {
+  transform: rotate(236.25deg);
+}
+
+#workskin .we-i22 {
+  transform: rotate(247.5deg);
+}
+
+#workskin .we-i23 {
+  transform: rotate(258.75deg);
+}
+
+#workskin .we-i24 {
+  transform: rotate(270deg);
+}
+
+#workskin .we-i25 {
+  transform: rotate(281.25deg);
+}
+
+#workskin .we-i26 {
+  transform: rotate(292.5deg);
+}
+
+#workskin .we-i27 {
+  transform: rotate(303.75deg);
+}
+
+#workskin .we-i28 {
+  transform: rotate(315deg);
+}
+
+#workskin .we-i29 {
+  transform: rotate(326.25deg);
+}
+
+#workskin .we-i30 {
+  transform: rotate(337.5deg);
+}
+
+#workskin .we-i31 {
+  transform: rotate(348.75deg);
+}
+
+#workskin .ward-eye .we-optical-inner {
+  position: absolute;
+  display: block;
+  top: 57.4px;
+  left: 57.4px;
+  width: 45.2px;
+  height: 45.2px;
+  box-sizing: border-box;
+  border: 1.2px solid #b0dbff;
+  border-radius: 50%;
+}
+
+#workskin .ward-eye .we-dot {
+  position: absolute;
+  display: block;
+  top: 74px;
+  left: 74px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #b0dbff;
+}
+
+#workskin .ward-emblem {
+  height: 100px;
+  text-align: center;
+}
+
+#workskin .ward-emblem .ward-eye {
+  margin: 0 auto;
+  transform: scale(0.625);
+  transform-origin: 50% 0;
+}
+
+#workskin .ward-profile .ward-emblem {
+  height: 80px;
+}
+
+#workskin .ward-profile .ward-eye {
+  transform: scale(0.5);
+}
+
+#workskin .ward-receipt .ward-emblem {
+  height: 64px;
+}
+
+#workskin .ward-receipt .ward-eye {
+  transform: scale(0.4);
+}
+
+#workskin .ward-infraction .ward-emblem {
+  height: 64px;
+}
+
+#workskin .ward-infraction .ward-eye {
+  transform: scale(0.4);
+}
+
+#workskin .ward-notification-group .ward-emblem {
+  height: 48px;
+}
+
+#workskin .ward-notification-group .ward-eye {
+  transform: scale(0.3);
+}
+
+#workskin .ward-livechat {
+  background-color: #101318;
+  border: 1px solid #42617b;
+  color: #d8dce3;
+  font-family: Helvetica, Arial, sans-serif;
+  max-width: 36em;
+  margin: 2em auto;
+}
+
+#workskin .ward-chat-header {
+  background-color: #22394d;
+  color: #b0dbff;
+  padding: 0.8em 1em;
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  border-bottom: 1px solid #42617b;
+}
+
+#workskin .ward-chat-scroll {
+  max-height: 20em;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding: 0.8em 1em;
+  font-size: 0.9em;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+#workskin .ward-chat-scroll p {
+  margin: 0.6em 0;
+}
+
+#workskin .ward-chat-user {
+  font-weight: bold;
+}
+
+#workskin .chat-robinz {
+  color: #d65b91;
+}
+
+#workskin .chat-didi {
+  color: #499bd5;
+}
+
+#workskin .chat-cupid {
+  color: #e26060;
+}
+
+#workskin .chat-bumble {
+  color: #f5ce58;
+}
+
+#workskin .chat-warrior {
+  color: #65a980;
+}
+
+#workskin .chat-gotham {
+  color: #c368df;
+}
+
+#workskin .chat-fishboy {
+  color: #32a7b8;
+}
+
+#workskin .chat-commons {
+  color: #dc8a38;
+}
+
+#workskin .chat-lexspace {
+  color: #999999;
+}
+
+#workskin .ward-chat-disabled {
+  background-color: #22394d;
+  color: #9bb8d0;
+  border-top: 1px solid #42617b;
+  text-align: center;
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  padding: 0.8em;
+}
+
+#workskin New CSS — Examination Grounds Initialization #workskin .ward-initialization {
+  max-width: 40em;
+}
+
+#workskin .ward-init-body {
+  padding: 1.5em;
+  background-color: #151f2a;
+}
+
+#workskin .ward-init-year {
+  color: #9bb8d0;
+  font-size: 0.8em;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+#workskin .ward-init-title {
+  color: #d8eaff;
+  font-size: 1.2em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+#workskin .ward-init-progress {
+  color: #80c7ff;
+  font-family: monospace;
+  font-size: 1.3em;
+  letter-spacing: 0.08em;
+  text-align: center;
+  margin: 1em auto 0.3em;
+}
+
+#workskin .ward-init-empty {
+  color: #2d4357;
+}
+
+#workskin .ward-init-percentage {
+  color: #80c7ff;
+  font-size: 1em;
+  font-weight: bold;
+  text-align: right;
+}
+
+#workskin .ward-init-caption {
+  color: #9bb8d0;
+  font-size: 0.7em;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-init-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid #42617b;
+  margin: 1.2em auto;
+}
+
+#workskin .ward-init-table td {
+  padding: 0.65em 0.2em;
+  border: none;
+  font-size: 0.85em;
+}
+
+#workskin .ward-init-system {
+  color: #d8eaff;
+}
+
+#workskin .ward-init-complete {
+  color: #83e5ad;
+  text-align: right;
+  font-weight: bold;
+}
+
+#workskin .ward-init-pending {
+  color: #f5df75;
+  text-align: right;
+  font-weight: bold;
+}
+
+#workskin .ward-init-footer {
+  background-color: #22394d;
+  border-top: 1px solid #42617b;
+  color: #9bb8d0;
+  font-size: 0.75em;
+  letter-spacing: 0.1em;
+  text-align: center;
+  padding: 1em;
+}
+
+#workskin .ward-initialization p.ward-init-pending {
+  text-align: center;
+  color: #ffb454;
+}
+
+#workskin .ward-initialization .ward-acquisition {
+  color: #ffb454;
+}
+
+#workskin .ward-initialization .ward-init-table {
+  margin: 0.8em auto;
+}
+
+#workskin .ward-initialization .ward-init-table td {
+  padding: 0.5em 0.2em;
+}
+
+#workskin .ward-asset-destruction {
+  max-width: 36em;
+}
+
+#workskin .ward-asset-warning {
+  background-color: #351d29;
+  border-top: 1px solid #754052;
+  border-bottom: 1px solid #754052;
+  padding: 1em;
+  text-align: center;
+}
+
+#workskin .ward-asset-warning-title {
+  color: #ff526d;
+  font-size: 1.5em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-asset-warning-type {
+  color: #ff8296;
+  font-size: 0.9em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-asset-body {
+  padding: 1.2em;
+}
+
+#workskin .ward-asset-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8em auto;
+}
+
+#workskin .ward-asset-table td {
+  border: none;
+  padding: 0.6em 0.2em;
+  vertical-align: middle;
+  font-size: 0.85em;
+}
+
+#workskin .ward-asset-label {
+  color: #9bb8d0;
+  width: 60%;
+}
+
+#workskin .ward-asset-value {
+  color: #d8eaff;
+  text-align: right;
+}
+
+#workskin .ward-asset-critical {
+  color: #ff526d;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-acquisition {
+  color: #ffb454;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-divider {
+  border: none;
+  border-top: 1px solid #42617b;
+  margin: 1.2em 0;
+  width: 100%;
+}
+
+#workskin .ward-asset-section {
+  color: #9bb8d0;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 0.5em 0;
+}
+
+#workskin .ward-asset-candidate {
+  color: #d8eaff;
+  font-size: 1.3em;
+  font-weight: bold;
+  text-align: center;
+}
+
+#workskin .ward-asset-penalty {
+  background-color: #351d29;
+  border: 1px solid #754052;
+  padding: 1em;
+  margin: 1em auto;
+  text-align: center;
+}
+
+#workskin .ward-asset-penalty-label {
+  color: #ff8296;
+  font-size: 0.8em;
+  letter-spacing: 0.1em;
+}
+
+#workskin .ward-asset-penalty-total {
+  color: #ff526d;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-index {
+  background-color: #192734;
+  border: 1px solid #30485c;
+  padding: 0.8em;
+  margin: 0.8em auto;
+  text-align: center;
+}
+
+#workskin .ward-asset-index-label {
+  color: #9bb8d0;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-asset-index-value {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-arrow {
+  color: #7e8d99;
+  padding: 0 0.4em;
+}
+
+#workskin .ward-asset-awarded {
+  color: #f5df75;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-active {
+  color: #83e5ad;
+  font-weight: bold;
+}
+
+#workskin .ward-asset-collective {
+  background-color: #2c2820;
+  border: 1px solid #80623d;
+  padding: 0.8em;
+  margin: 1em auto;
+  text-align: center;
+}
+
+#workskin .ward-asset-collective-label {
+  color: #d6ae72;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+}
+
+#workskin .ward-asset-collective-name {
+  color: #ffb454;
+  font-size: 1.3em;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+}
+
+#workskin .ward-asset-collective-count {
+  color: #d6ae72;
+  font-size: 0.85em;
+}
+
+#workskin .ward-asset-total-label {
+  color: #9bb8d0;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+#workskin .ward-asset-total-value {
+  color: #ff526d;
+  font-size: 1.5em;
+  font-weight: bold;
+  text-align: center;
+}
+
+#workskin .registry {
+  background: #101318;
+  color: #d8dce3;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 16px;
+  margin: 2em auto;
+  border: 1px solid #343c46;
+  border-radius: 4px;
+  max-width: 720px;
+  box-sizing: border-box;
+}
+
+#workskin .registry-header {
+  color: #e49c50;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #414750;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+#workskin .registry-search {
+  background: #191e25;
+  border: 1px solid #343c46;
+  border-radius: 3px;
+  color: #d8dce3;
+  padding: 10px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+#workskin .registry-results {
+  color: #929ba8;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin: 10px 0 16px;
+}
+
+#workskin .registry-card {
+  background: #151a21;
+  border: 1px solid;
+  border-radius: 4px;
+  padding: 14px;
+  margin: 16px 0;
+}
+
+#workskin .registry-queen {
+  color: #8bb89b;
+  border-color: #40594a;
+}
+
+#workskin .registry-star {
+  color: #d8b66b;
+  border-color: #665735;
+}
+
+#workskin .registry-atlantis {
+  color: #5fc8ba;
+  border-color: #35665f;
+}
+
+#workskin .registry-lex {
+  color: #729aff;
+  border-color: #4265a9;
+}
+
+#workskin .registry-corporation {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 4px;
+}
+
+#workskin .registry-generation {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+#workskin .registry-grayson {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+#workskin .registry-metadata {
+  border-top: 1px solid #343c46;
+  border-bottom: 1px solid #343c46;
+  padding: 10px 0;
+}
+
+#workskin .registry-field {
+  display: table;
+  width: 100%;
+  margin: 4px 0;
+}
+
+#workskin .registry-label {
+  display: table-cell;
+  color: #929ba8;
+  font-size: 10px;
+  letter-spacing: 0.3px;
+  padding-right: 10px;
+  vertical-align: middle;
+}
+
+#workskin .registry-value {
+  display: table-cell;
+  color: #d8dce3;
+  font-size: 11px;
+  font-weight: bold;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .registry-total {
+  display: table;
+  width: 100%;
+  padding: 12px 0;
+}
+
+#workskin .registry-total-label {
+  display: table-cell;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+}
+
+#workskin .registry-count {
+  display: table-cell;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .registry-products {
+  background: #101318;
+  padding: 8px 10px;
+  border-radius: 3px;
+}
+
+#workskin .registry-product {
+  display: table;
+  width: 100%;
+  padding: 5px 0;
+  border-bottom: 1px solid #252b33;
+}
+
+#workskin .registry-product-last {
+  border-bottom: none;
+}
+
+#workskin .registry-product-name {
+  display: table-cell;
+  color: #d8dce3;
+  font-size: 13px;
+  padding-right: 10px;
+  vertical-align: middle;
+}
+
+#workskin .registry-aptitude {
+  display: table-cell;
+  color: #929ba8;
+  font-size: 11px;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .registry-pagination {
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  margin-top: 12px;
+}
+
+#workskin .registry-additional {
+  color: #929ba8;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+#workskin .registry-footer {
+  border-top: 1px solid #343c46;
+  color: #929ba8;
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding-top: 12px;
+  margin-top: 16px;
+}
+
+#workskin .registry {
+  padding: 12px;
+  line-height: 1.3;
+}
+
+#workskin .registry p {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+}
+
+#workskin .registry-card {
+  padding: 12px;
+  margin: 10px 0;
+}
+
+#workskin .registry-corporation {
+  margin: 0 0 4px;
+  padding: 0;
+  line-height: 1.2;
+}
+
+#workskin .registry-generation,
+#workskin .registry-grayson {
+  margin: 0 0 10px;
+  padding: 0;
+  line-height: 1.2;
+}
+
+#workskin .registry-metadata {
+  padding: 6px 0;
+}
+
+#workskin .registry-field,
+#workskin .registry-product,
+#workskin .registry-total {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  font-size: 0;
+}
+
+#workskin .registry-field {
+  padding: 3px 0;
+}
+
+#workskin .registry-label,
+#workskin .registry-value,
+#workskin .registry-product-name,
+#workskin .registry-aptitude,
+#workskin .registry-total-label,
+#workskin .registry-count {
+  display: inline-block;
+  box-sizing: border-box;
+  margin: 0;
+  vertical-align: middle;
+  line-height: 1.3;
+}
+
+#workskin .registry-label {
+  width: 55%;
+  font-size: 10px;
+}
+
+#workskin .registry-value {
+  width: 45%;
+  font-size: 11px;
+  text-align: right;
+}
+
+#workskin .registry-total {
+  padding: 8px 0;
+}
+
+#workskin .registry-total-label {
+  width: 75%;
+  font-size: 10px;
+}
+
+#workskin .registry-count {
+  width: 25%;
+  font-size: 24px;
+  text-align: right;
+}
+
+#workskin .registry-products {
+  padding: 4px 8px;
+}
+
+#workskin .registry-product {
+  padding: 5px 0;
+}
+
+#workskin .registry-product-name {
+  width: 42%;
+  font-size: 13px;
+}
+
+#workskin .registry-aptitude {
+  width: 58%;
+  font-size: 11px;
+  text-align: right;
+}
+
+#workskin .registry-pagination {
+  margin-top: 8px;
+}
+
+#workskin .registry-additional {
+  margin-top: 2px;
+}
+
+#workskin .registry-queen {
+  background: #0d0d10;
+  color: #ed5959;
+  border-color: #913b3b;
+}
+
+#workskin .registry-queen .registry-products {
+  background: #151215;
+}
+
+#workskin .registry-queen .registry-metadata {
+  border-color: #713333;
+}
+
+#workskin .registry-queen .registry-product {
+  border-color: #302024;
+}
+
+#workskin .registry-star {
+  background: #1d1815;
+  color: #f5d94e;
+  border-color: #a34436;
+}
+
+#workskin .registry-star .registry-corporation,
+#workskin .registry-star .registry-total-label {
+  color: #ed5959;
+}
+
+#workskin .registry-star .registry-metadata {
+  border-color: #913b3b;
+}
+
+#workskin .registry-star .registry-products {
+  background: #161311;
+}
+
+#workskin .registry-star .registry-product {
+  border-color: #392821;
+}
+
+#workskin .registry-atlantis {
+  background: #142023;
+  color: #62d9d8;
+  border-color: #658b90;
+}
+
+#workskin .registry-atlantis .registry-corporation,
+#workskin .registry-atlantis .registry-total-label {
+  color: #c5cdd5;
+}
+
+#workskin .registry-atlantis .registry-metadata {
+  border-color: #658b90;
+}
+
+#workskin .registry-atlantis .registry-products {
+  background: #10191c;
+}
+
+#workskin .registry-atlantis .registry-product {
+  border-color: #293b40;
+}
+
+#workskin .registry-lex {
+  background: #090d15;
+  color: #4c9aff;
+  border-color: #285b9c;
+}
+
+#workskin .registry-lex .registry-metadata {
+  border-color: #285b9c;
+}
+
+#workskin .registry-lex .registry-products {
+  background: #0e1520;
+}
+
+#workskin .registry-lex .registry-product {
+  border-color: #1e3049;
+}
+
+#workskin .registry .registry-product-last {
+  border-bottom: none;
+}
+
+#workskin .registry-collection {
+  color: #4c9aff;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  padding: 8px 0;
+  margin: 0 0 4px;
+  border-bottom: 1px solid #285b9c;
+}
+
+#workskin .registry-collection-next {
+  margin-top: 12px;
+  border-top: 1px solid #285b9c;
+}
+
+#workskin .registry-pagebar {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #285b9c;
+  font-size: 0;
+}
+
+#workskin .registry-page-number {
+  display: inline-block;
+  width: 50%;
+  color: #929ba8;
+  font-size: 10px;
+  vertical-align: middle;
+}
+
+#workskin .registry-page-next {
+  display: inline-block;
+  width: 50%;
+  color: #4c9aff;
+  font-size: 10px;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .registry-header {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 0;
+  padding: 4px 0 10px;
+  margin: 0 0 12px;
+  border-bottom: 1px solid #343c46;
+}
+
+#workskin .registry-network {
+  display: inline-block;
+  width: 60%;
+  color: #e49c50;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+
+#workskin .registry-connection {
+  display: inline-block;
+  width: 40%;
+  color: #70ce91;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-align: right;
+  vertical-align: middle;
+}
+
+#workskin .registry-title {
+  color: #d8dce3;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+#workskin .registry-search {
+  background: #191e25;
+  border: 1px solid #424a56;
+  border-radius: 3px;
+  color: #d8dce3;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+}
+
+#workskin .registry-search-icon {
+  color: #929ba8;
+  font-size: 18px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+#workskin .registry-results {
+  display: block;
+  width: 100%;
+  font-size: 0;
+  margin: 8px 0 14px;
+}
+
+#workskin .registry-filter {
+  display: inline-block;
+  width: 60%;
+  color: #929ba8;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+}
+
+#workskin .registry-result-count {
+  display: inline-block;
+  width: 40%;
+  color: #929ba8;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  text-align: right;
+  vertical-align: middle;
+}
