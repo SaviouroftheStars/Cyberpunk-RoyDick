@@ -2479,3 +2479,37 @@
   text-align: right;
   vertical-align: middle;
 }
+
+/* ========================================
+   REGISTRY — PRIME BRANDING
+   ======================================== */
+
+/* Queen Industries — Corporate identity */
+
+#workskin .registry-queen .registry-corporation {
+  color: #55b879;
+}
+
+/* Generation Harper — Personal identity */
+
+#workskin .registry-queen .registry-collection {
+  color: #f05258;
+  border-bottom-color: #783438;
+}
+
+#workskin .registry-queen .registry-collection-next {
+  border-top-color: #783438;
+}
+
+/* ========================================
+   REGISTRY — LEGAL DISCLOSURES
+   ======================================== */
+
+#workskin .registry-notice {
+  color: #929ba8;
+  font-size: 9px;
+  font-weight: normal;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+  margin: 8px 0 2px;
+}
