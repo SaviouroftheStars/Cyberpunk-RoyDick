@@ -2557,3 +2557,47 @@
 #workskin .registry-atlantis .registry-collection-next {
   border-top-color: #397b8b;
 }
+/* ========================================
+   GENERATION WEST
+   ======================================== */
+
+/* S.T.A.R. Labs — Corporate identity */
+
+#workskin .registry-star .registry-corporation {
+  color: #d9b45d;
+}
+
+/* Generation West — Personal identity */
+
+#workskin .registry-star {
+  background: #1c1113;
+  border-color: #a83c3c;
+  color: #f0d34e;
+}
+
+#workskin .registry-star .registry-generation,
+#workskin .registry-star .registry-count,
+#workskin .registry-star .registry-total-label {
+  color: #f0d34e;
+}
+
+#workskin .registry-star .registry-metadata {
+  border-color: #a83c3c;
+}
+
+#workskin .registry-star .registry-products {
+  background: #241719;
+}
+
+#workskin .registry-star .registry-product {
+  border-bottom-color: #43282a;
+}
+
+#workskin .registry-star .registry-collection {
+  color: #f0d34e;
+  border-bottom-color: #a83c3c;
+}
+
+#workskin .registry-star .registry-collection-next {
+  border-top-color: #a83c3c;
+}
