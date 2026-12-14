@@ -59,3 +59,31 @@ body {
     overflow-wrap: anywhere;
   }
 }
+/* ========================================
+   COMMERCIAL SOFTWARE REGISTRY
+   GitHub preview alignment
+   ======================================== */
+
+#workskin .registry-header,
+#workskin .registry-results {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+}
+
+#workskin .registry-network,
+#workskin .registry-connection,
+#workskin .registry-filter,
+#workskin .registry-result-count {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  float: none;
+}
+
+#workskin .registry-connection,
+#workskin .registry-result-count {
+  margin-left: auto;
+  text-align: right;
+}
