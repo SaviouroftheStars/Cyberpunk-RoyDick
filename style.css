@@ -2645,3 +2645,14 @@
 #workskin .registry-ferris .registry-collection-next {
   border-top-color: #82702c;
 }
+/* ========================================
+   RICHARD GRAYSON — PAGINATION
+   ======================================== */
+
+#workskin .registry-lex .registry-pagination {
+  color: #929ba8;
+  text-align: center;
+  border-top: 1px solid #285b9c;
+  padding-top: 10px;
+  margin-top: 8px;
+}
