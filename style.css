@@ -2601,3 +2601,47 @@
 #workskin .registry-star .registry-collection-next {
   border-top-color: #a83c3c;
 }
+/* ========================================
+   GENERATION BEECHER
+   ======================================== */
+
+/* Ferris — Corporate identity */
+
+#workskin .registry-ferris .registry-corporation {
+  color: #ff459c;
+}
+
+/* Generation Beecher — Personal identity */
+
+#workskin .registry-ferris {
+  background: #131313;
+  border-color: #82702c;
+  color: #f5c842;
+}
+
+#workskin .registry-ferris .registry-generation,
+#workskin .registry-ferris .registry-count,
+#workskin .registry-ferris .registry-total-label {
+  color: #f5c842;
+}
+
+#workskin .registry-ferris .registry-metadata {
+  border-color: #82702c;
+}
+
+#workskin .registry-ferris .registry-products {
+  background: #1b1a15;
+}
+
+#workskin .registry-ferris .registry-product {
+  border-bottom-color: #393421;
+}
+
+#workskin .registry-ferris .registry-collection {
+  color: #f5c842;
+  border-bottom-color: #82702c;
+}
+
+#workskin .registry-ferris .registry-collection-next {
+  border-top-color: #82702c;
+}
