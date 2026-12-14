@@ -2513,3 +2513,47 @@
   letter-spacing: 0.3px;
   margin: 8px 0 2px;
 }
+/* ========================================
+   GENERATION SHAYARIS
+   ======================================== */
+
+/* Atlantis Inc. — Corporate identity */
+
+#workskin .registry-atlantis .registry-corporation {
+  color: #c1dadd;
+}
+
+/* Generation Shayaris — Personal identity */
+
+#workskin .registry-atlantis {
+  background: #101b24;
+  border-color: #397b8b;
+  color: #65cdd5;
+}
+
+#workskin .registry-atlantis .registry-generation,
+#workskin .registry-atlantis .registry-count,
+#workskin .registry-atlantis .registry-total-label {
+  color: #65cdd5;
+}
+
+#workskin .registry-atlantis .registry-metadata {
+  border-color: #397b8b;
+}
+
+#workskin .registry-atlantis .registry-products {
+  background: #14232d;
+}
+
+#workskin .registry-atlantis .registry-product {
+  border-bottom-color: #293e49;
+}
+
+#workskin .registry-atlantis .registry-collection {
+  color: #65cdd5;
+  border-bottom-color: #397b8b;
+}
+
+#workskin .registry-atlantis .registry-collection-next {
+  border-top-color: #397b8b;
+}
