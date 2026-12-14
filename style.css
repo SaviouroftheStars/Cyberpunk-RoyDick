@@ -2595,6 +2595,177 @@
 
 #workskin .registry-star .registry-collection {
   color: #f0d34e;
+  /* ========================================
+   MUNICIPAL NETWORK — ANONYMOUS FORUM
+   ======================================== */
+
+#workskin .forum {
+    background: #101318;
+    border: 1px solid #343c46;
+    border-radius: 4px;
+    color: #d8dce3;
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 16px;
+    margin: 24px auto;
+    max-width: 760px;
+    box-sizing: border-box;
+}
+
+
+/* MUNICIPAL NETWORK HEADER */
+
+#workskin .forum-header {
+    display: block;
+    width: 100%;
+    font-size: 0;
+    padding: 4px 0 10px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #343c46;
+}
+
+#workskin .forum-network {
+    display: inline-block;
+    width: 60%;
+    color: #e49c50;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    vertical-align: middle;
+}
+
+#workskin .forum-connection {
+    display: inline-block;
+    width: 40%;
+    color: #70ce91;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-align: right;
+    vertical-align: middle;
+}
+
+
+/* FORUM NAVIGATION */
+
+#workskin .forum-navigation {
+    color: #929ba8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+}
+
+
+/* THREAD HEADER */
+
+#workskin .forum-thread-header {
+    margin-bottom: 16px;
+}
+
+#workskin .forum-title {
+    color: #d8dce3;
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+#workskin .forum-thread-status {
+    color: #929ba8;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+
+/* THREAD POSTS */
+
+#workskin .forum-posts {
+    border: 1px solid #343c46;
+    border-radius: 2px;
+}
+
+#workskin .forum-post {
+    background: #191e25;
+    padding: 12px 14px;
+    border-bottom: 1px solid #343c46;
+}
+
+#workskin .forum-post:nth-child(even) {
+    background: #14181e;
+}
+
+#workskin .forum-post:last-child {
+    border-bottom: none;
+}
+
+
+/* ANONYMOUS USER IDENTIFIERS */
+
+#workskin .forum-user {
+    color: #8d9eaf;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    margin-bottom: 6px;
+}
+
+
+/* POST CONTENT */
+
+#workskin .forum-message {
+    color: #d8dce3;
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.6;
+    letter-spacing: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* MODERATION NOTICE */
+
+#workskin .forum-moderation {
+    background: #211416;
+    border: 1px solid #783438;
+    padding: 14px;
+    margin-top: 14px;
+}
+
+#workskin .forum-moderation-title {
+    color: #f05258;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+
+#workskin .forum-moderation-detail {
+    color: #c68e90;
+    font-size: 10px;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+}
+
+#workskin .forum-moderation-status {
+    color: #f05258;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    border-top: 1px solid #783438;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+
+/* ARCHIVE FOOTER */
+
+#workskin .forum-footer {
+    color: #747f8c;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: 14px;
+}
   border-bottom-color: #a83c3c;
 }
 
